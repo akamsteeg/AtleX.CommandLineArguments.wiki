@@ -1,3 +1,13 @@
+# Installation
+
+First, we need to install the AtleX.CommandLineArguments package in our project. Since it's available as a NuGet package [on NuGet.org](https://www.nuget.org/packages/AtleX.CommandLineArguments/), we can use the NuGet package manager or the package manager console:
+
+```
+install-package AtleX.CommandLineArguments -Pre
+```
+
+The library supports .NET 4.5, 4.6 and NETSTANDARD 1.5 so you can use it on the full .NET framework as well as on .NET Core.
+
 # First steps
 
 AtleX.CommandLineArguments parses the command line arguments supplied by the user to a strongly typed object. So, first we're going to create an object that will hold our values. For that we need a new class that extends `Arguments`, a built-in class from the library.
@@ -31,8 +41,15 @@ public class Program
         }
         else
         {
-            Console.WriteLine($"Hello {cliArguments.Name}");
+            Console.WriteLine($"Hello {cliArguments.Name}!");
         }
     }
 }
+```
+
+When the user starts our application with the argument we show a greeting:
+
+```
+c:\sample.exe /Name Alex
+Hello Alex!
 ```
