@@ -1,0 +1,1 @@
+AtleX.CommmandLineArguments has the notion of optional and required arguments. 
