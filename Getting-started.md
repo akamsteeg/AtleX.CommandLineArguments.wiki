@@ -3,7 +3,7 @@
 First, we need to install the AtleX.CommandLineArguments package in our project. Since it's available as a NuGet package [on NuGet.org](https://www.nuget.org/packages/AtleX.CommandLineArguments/), we can use the NuGet package manager or the package manager console:
 
 ```
-install-package AtleX.CommandLineArguments -Pre
+install-package AtleX.CommandLineArguments
 ```
 
 The library supports .NET 4.5, 4.6 and NETSTANDARD 1.5 so you can use it on the full .NET framework as well as on .NET Core.
