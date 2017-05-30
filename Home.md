@@ -13,7 +13,7 @@ Supported .NET frameworks:
 AtleX.CommandLineArguments is available [as NuGet package](https://www.nuget.org/packages/AtleX.CommandLineArguments/):
 
 ```
-install-package AtleX.CommandLineArguments -Pre
+install-package AtleX.CommandLineArguments
 ```
 
 Symbols are available via [SymbolSource](http://www.symbolsource.org/Public).
