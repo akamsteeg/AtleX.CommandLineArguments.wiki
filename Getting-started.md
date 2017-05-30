@@ -53,3 +53,6 @@ When the user starts our application with the argument we show a greeting:
 c:\sample.exe /Name Alex
 Hello Alex!
 ```
+
+# Next steps
+Working with [required command line arguments](https://github.com/akamsteeg/AtleX.CommandLineArguments/wiki/Required-command-line-arguments).
