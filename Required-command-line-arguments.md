@@ -21,8 +21,8 @@ The `[Required]` attribute has a parameter `ErrorMessage` which you can use to g
 ```csharp
 internal sealed class CliArguments : Arguments
 {
-    [Required(ErrorMessage = "Name is required", AllowEmptyStrings = true)]
-    public string Name
+    [Required(ErrorMessage = "EnableStatus is required", AllowEmptyStrings = true)]
+    public bool EnableStatus
     {
         get;
         set;
