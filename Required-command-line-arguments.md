@@ -15,3 +15,19 @@ internal sealed class CliArguments : Arguments
     }
 }
 ```
+
+The `[Required]` attribute has a parameter `ErrorMessage` which you can use to get a custom error message if the value was not set. Also, for required arguments without a value (`/enableStatus`) you can set the `AllowEmptyString` parameter to `false`.
+
+```csharp
+internal sealed class CliArguments : Arguments
+{
+    [Required(ErrorMessage = "Name is required", AllowEmptyStrings = true)]
+    public string Name
+    {
+        get;
+        set;
+    }
+}
+```
+
+Validating required arguments is done by the built-in `RequiredArgumentValidator` which must be set in the configuration.
