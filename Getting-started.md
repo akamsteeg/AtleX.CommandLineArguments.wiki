@@ -55,4 +55,4 @@ Hello Alex!
 ```
 
 # Next steps
-Working with [required command line arguments](https://github.com/akamsteeg/AtleX.CommandLineArguments/wiki/Required-command-line-arguments).
+Working with [configuring AtleX.CommandLineArguments](https://github.com/akamsteeg/AtleX.CommandLineArguments/wiki/Configuring-AtleX.CommandLineParameters) and [required command line arguments](https://github.com/akamsteeg/AtleX.CommandLineArguments/wiki/Required-command-line-arguments)
