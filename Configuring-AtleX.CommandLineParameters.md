@@ -22,24 +22,23 @@ public class MyConfiguration : CommandLineArgumentsConfiguration
   }
 ```
 
-The second one is by using the fluent API `ConfigurationBuilder`:
+The second one is by just instantiating the `CommandLineArgumentsConfiguration` directly and configuring it.
 
 ```csharp
-var configuration = ConfigurationBuilder.For(new WindowsStyleCommandLineArgumentsParser())
-          .With(new WindowsStyleHelpWriter())
-          .With(new RequiredArgumentValidator())
-          .With(new BoolTypeParser())
-          .With(new ByteTypeParser())
-          .With(new CharTypeParser())
-          .With(new DateTimeTypeParser())
-          .With(new DecimalTypeParser())
-          .With(new DoubleTypeParser())
-          .With(new FloatTypeParser())
-          .With(new IntTypeParser())
-          .With(new LongTypeParser())
-          .With(new ShortTypeParser())
-          .With(new StringTypeParser());
+var configuration = new CommandLineArgumentsConfiguration();
 ```
+
+This creates a new configuration with the built-in validators and type parsers. You can add custom ones by calling `.Add()`.
+
+```csharp
+configuration.Add(new CustomValidator());
+```
+
+```csharp
+configuration.Add(new CustomTypeParser());
+```
+
+There are overrides of `.Add()` available that accept enumerables of `IArgumentValidator` and `ITypeParser`.
 
 # Using the configuration
 
