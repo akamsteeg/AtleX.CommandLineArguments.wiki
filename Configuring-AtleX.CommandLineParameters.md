@@ -31,11 +31,8 @@ var configuration = new CommandLineArgumentsConfiguration();
 This creates a new configuration with the built-in validators and type parsers. You can add custom ones by calling `.Add()`.
 
 ```csharp
-configuration.Add(new CustomValidator());
-```
-
-```csharp
-configuration.Add(new CustomTypeParser());
+configuration.Add(new CustomValidator()); // Adds a custom IArgumentValidator implementation
+configuration.Add(new CustomTypeParser()); // Adds a custom ITypeParser implementation
 ```
 
 There are overrides of `.Add()` available that accept enumerables of `IArgumentValidator` and `ITypeParser`.
