@@ -4,9 +4,8 @@ AtleX.CommandLineArguments is a helper library to facilitate parsing command lin
 
 Supported .NET frameworks:
 
-* NET 4.5
-* NET 4.6
-* NETSTANDARD 1.5
+* NET 4.6.1+
+* NETSTANDARD 2.0
 
 # Installation
 
