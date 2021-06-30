@@ -6,7 +6,7 @@ First, we need to install the AtleX.CommandLineArguments package in our project.
 install-package AtleX.CommandLineArguments
 ```
 
-The library supports .NET 4.5, 4.6 and NETSTANDARD 1.5 so you can use it on the full .NET framework as well as on .NET Core.
+See [Home](https://github.com/akamsteeg/AtleX.CommandLineArguments/wiki) for the list of supported frameworks.
 
 # First steps
 
@@ -34,8 +34,7 @@ public class Program
 {
     static void Main(string[] args)
     {
-        var cliArguments = new CliArguments();
-        if (!CommandLineArguments.TryParse<CliArguments>(args, out cliArguments))
+        if (!CommandLineArguments.TryParse<CliArguments>(args, out var cliArguments))
         {
             // Oops, something was wrong
         }
